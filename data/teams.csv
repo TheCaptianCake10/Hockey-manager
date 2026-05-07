@@ -1,0 +1,33 @@
+id,city,name,abbrev,arena,division_id,budget_m
+0,Boston,Bruins,BOS,TD Garden,1,90
+1,Buffalo,Sabres,BUF,KeyBank Center,1,75
+2,Detroit,Red Wings,DET,Little Caesars Arena,1,80
+3,Florida,Panthers,FLA,Amerant Bank Arena,1,88
+4,Montreal,Canadiens,MTL,Bell Centre,1,85
+5,Ottawa,Senators,OTT,Canadian Tire Centre,1,75
+6,Tampa Bay,Lightning,TBL,Amalie Arena,1,88
+7,Toronto,Maple Leafs,TOR,Scotiabank Arena,1,90
+8,Carolina,Hurricanes,CAR,PNC Arena,2,85
+9,Columbus,Blue Jackets,CBJ,Nationwide Arena,2,72
+10,New Jersey,Devils,NJD,Prudential Center,2,82
+11,New York,Islanders,NYI,UBS Arena,2,80
+12,New York,Rangers,NYR,Madison Square Garden,2,90
+13,Philadelphia,Flyers,PHI,Wells Fargo Center,2,80
+14,Pittsburgh,Penguins,PIT,PPG Paints Arena,2,82
+15,Washington,Capitals,WSH,Capital One Arena,2,85
+16,Chicago,Blackhawks,CHI,United Center,3,78
+17,Colorado,Avalanche,COL,Ball Arena,3,88
+18,Dallas,Stars,DAL,American Airlines Center,3,85
+19,Minnesota,Wild,MIN,Xcel Energy Center,3,83
+20,Nashville,Predators,NSH,Bridgestone Arena,3,80
+21,St. Louis,Blues,STL,Enterprise Center,3,82
+22,Utah,Hockey Club,UTA,Delta Center,3,78
+23,Winnipeg,Jets,WPG,Canada Life Centre,3,80
+24,Anaheim,Ducks,ANA,Honda Center,4,72
+25,Calgary,Flames,CGY,Scotiabank Saddledome,4,80
+26,Edmonton,Oilers,EDM,Rogers Place,4,85
+27,Los Angeles,Kings,LAK,Crypto.com Arena,4,85
+28,San Jose,Sharks,SJS,SAP Center,4,75
+29,Seattle,Kraken,SEA,Climate Pledge Arena,4,80
+30,Vancouver,Canucks,VAN,Rogers Arena,4,83
+31,Vegas,Golden Knights,VGK,T-Mobile Arena,4,88
